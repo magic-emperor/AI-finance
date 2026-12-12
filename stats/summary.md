@@ -1,11 +1,11 @@
-# Scoreboard v2 (shadow) — 2026-12-11 07:16Z
+# Scoreboard v2 (shadow) — 2026-12-12 07:12Z
 
 Grader grader_v2.0. Visible weeks only. Holdout weeks are sealed; only their counts are shown.
 Net of costs for NSE equities. Excess vs ^NSEI for .NS; raw return otherwise. Entry = decision-day close if before 15:00 IST, else next close. **Small samples: read the confidence intervals, not the means.**
 
 ## Coverage
 
-- Flags (opportunities): 6215 total; visible 3100 (graded at 5d 2175, pending 664, ungradeable 261, no instrument 0); holdout 3115 (sealed)
+- Flags (opportunities): 6333 total; visible 3218 (graded at 5d 2039, pending 697, ungradeable 482, no instrument 0); holdout 3115 (sealed)
 - Decisions: 4 total; visible 1; excluded 1; reaffirm 0
 - Macro views: 19 total; visible graded 1
 
@@ -19,39 +19,39 @@ Net of costs for NSE equities. Excess vs ^NSEI for .NS; raw return otherwise. En
 
 | kind | horizon | graded | B0 rule | B0 n | B0 net (95% week-block CI) | B0 hit [Wilson] | mean cost | mean abs excess (no B0) |
 |---|---|---|---|---|---|---|---|---|
-| announcement | 1d | 444 | typed_announcement | 141 | -1.16% [-2.09%, -0.04%] n=141, 6 wk | 39.0% [31.3%, 47.2%] | 0.7% | - |
-| announcement | 5d | 417 | typed_announcement | 136 | -2.24% [-5.43%, +0.79%] n=136, 5 wk | 36.8% [29.1%, 45.1%] | 0.7% | - |
-| announcement | 20d | 268 | typed_announcement | 90 | -7.87% [-13.42%, -3.54%] n=90, 4 wk | 20.0% [13.0%, 29.4%] | 0.6% | - |
-| block_deal_buy | 1d | 136 | UP | 136 | -1.65% [-2.07%, -0.32%] n=136, 6 wk | 29.4% [22.4%, 37.6%] | 0.5% | - |
-| block_deal_buy | 5d | 133 | UP | 133 | -0.46% [-0.70%, -0.30%] n=133, 5 wk | 29.3% [22.3%, 37.6%] | 0.5% | - |
-| block_deal_buy | 20d | 14 | UP | 14 | -1.29% [-4.93%, +6.54%] n=14, 4 wk | 14.3% [4.0%, 39.9%] | 0.4% | - |
-| bulk_deal_buy | 1d | 747 | UP | 747 | -1.62% [-2.45%, -0.20%] n=747, 6 wk | 35.7% [32.4%, 39.2%] | 0.7% | - |
-| bulk_deal_buy | 5d | 670 | UP | 670 | -4.72% [-8.13%, +0.02%] n=670, 5 wk | 27.3% [24.1%, 30.8%] | 0.7% | - |
-| bulk_deal_buy | 20d | 384 | UP | 384 | -14.88% [-17.23%, -7.11%] n=384, 4 wk | 13.3% [10.2%, 17.0%] | 0.6% | - |
-| macro_move | 1d | 48 | hint | 46 | +0.05% [-0.18%, +0.34%] n=46, 6 wk | 56.5% [42.2%, 69.8%] | 0.0% | - |
-| macro_move | 5d | 47 | hint | 45 | +0.07% [-0.57%, +0.45%] n=45, 5 wk | 60.0% [45.5%, 73.0%] | 0.0% | - |
-| macro_move | 20d | 29 | hint | 27 | +2.41% [+1.47%, +3.07%] n=27, 4 wk | 66.7% [47.8%, 81.4%] | 0.0% | - |
-| news_multi_source | 1d | 138 | not in B0 | 0 | - | - | - | 2.5% |
-| news_multi_source | 5d | 138 | not in B0 | 0 | - | - | - | 5.3% |
-| news_multi_source | 20d | 98 | not in B0 | 0 | - | - | - | 9.8% |
-| sast_acquisition | 1d | 26 | UP | 26 | -0.72% [-1.46%, +0.57%] n=26, 6 wk | 46.2% [28.8%, 64.5%] | 0.6% | - |
-| sast_acquisition | 5d | 17 | UP | 17 | -4.54% [-8.39%, -1.12%] n=17, 5 wk | 29.4% [13.3%, 53.1%] | 0.7% | - |
-| sast_acquisition | 20d | 10 | UP | 10 | -14.96% [-21.63%, -2.35%] n=10, 3 wk | 20.0% [5.7%, 51.0%] | 0.7% | - |
-| volume_breakout | 1d | 715 | hint | 715 | -1.08% [-1.21%, -0.78%] n=715, 6 wk | 42.5% [38.9%, 46.2%] | 0.7% | - |
-| volume_breakout | 5d | 656 | hint | 656 | -2.82% [-3.73%, -1.33%] n=656, 5 wk | 34.9% [31.4%, 38.6%] | 0.7% | - |
-| volume_breakout | 20d | 423 | hint | 423 | -7.46% [-11.54%, -3.81%] n=423, 4 wk | 31.9% [27.7%, 36.5%] | 0.7% | - |
-| volume_spurt_notice | 1d | 110 | not in B0 | 0 | - | - | - | 2.2% |
-| volume_spurt_notice | 5d | 97 | not in B0 | 0 | - | - | - | 4.9% |
-| volume_spurt_notice | 20d | 71 | not in B0 | 0 | - | - | - | 15.6% |
+| announcement | 1d | 451 | typed_announcement | 147 | -1.15% [-2.02%, -0.18%] n=147, 6 wk | 37.4% [30.0%, 45.5%] | 0.7% | - |
+| announcement | 5d | 421 | typed_announcement | 140 | -2.21% [-5.68%, +0.85%] n=140, 5 wk | 37.9% [30.2%, 46.1%] | 0.7% | - |
+| announcement | 20d | 282 | typed_announcement | 95 | -9.32% [-14.16%, -5.46%] n=95, 4 wk | 17.9% [11.5%, 26.8%] | 0.7% | - |
+| block_deal_buy | 1d | 62 | UP | 62 | -0.56% [-2.24%, -0.05%] n=62, 6 wk | 62.9% [50.5%, 73.8%] | 0.4% | - |
+| block_deal_buy | 5d | 59 | UP | 59 | -0.35% [-2.78%, +1.01%] n=59, 5 wk | 62.7% [50.0%, 73.9%] | 0.4% | - |
+| block_deal_buy | 20d | 13 | UP | 13 | -4.61% [-8.77%, +8.57%] n=13, 4 wk | 7.7% [1.4%, 33.3%] | 0.4% | - |
+| bulk_deal_buy | 1d | 764 | UP | 764 | -1.79% [-2.85%, -0.19%] n=764, 6 wk | 33.8% [30.5%, 37.2%] | 0.7% | - |
+| bulk_deal_buy | 5d | 650 | UP | 650 | -5.46% [-9.14%, -0.40%] n=650, 5 wk | 25.7% [22.5%, 29.2%] | 0.7% | - |
+| bulk_deal_buy | 20d | 411 | UP | 411 | -14.20% [-17.08%, -6.89%] n=411, 4 wk | 13.6% [10.6%, 17.3%] | 0.7% | - |
+| macro_move | 1d | 42 | hint | 40 | +0.04% [-0.20%, +0.34%] n=40, 6 wk | 55.0% [39.8%, 69.3%] | 0.0% | - |
+| macro_move | 5d | 41 | hint | 39 | -0.00% [-0.66%, +0.46%] n=39, 5 wk | 59.0% [43.4%, 72.9%] | 0.0% | - |
+| macro_move | 20d | 27 | hint | 25 | +2.54% [+0.96%, +3.45%] n=25, 4 wk | 68.0% [48.4%, 82.8%] | 0.0% | - |
+| news_multi_source | 1d | 122 | not in B0 | 0 | - | - | - | 2.2% |
+| news_multi_source | 5d | 121 | not in B0 | 0 | - | - | - | 5.1% |
+| news_multi_source | 20d | 93 | not in B0 | 0 | - | - | - | 9.4% |
+| sast_acquisition | 1d | 19 | UP | 19 | -0.73% [-1.05%, -0.32%] n=19, 5 wk | 57.9% [36.3%, 76.9%] | 0.7% | - |
+| sast_acquisition | 5d | 14 | UP | 14 | -4.24% [-7.50%, -0.98%] n=14, 4 wk | 28.6% [11.7%, 54.6%] | 0.7% | - |
+| sast_acquisition | 20d | 7 | UP | 7 | -13.04% [-14.82%, -8.59%] n=7, 2 wk | 14.3% [2.6%, 51.3%] | 0.7% | - |
+| volume_breakout | 1d | 710 | hint | 710 | -1.10% [-1.25%, -0.72%] n=710, 6 wk | 43.4% [39.8%, 47.1%] | 0.7% | - |
+| volume_breakout | 5d | 633 | hint | 633 | -2.93% [-3.91%, -1.30%] n=633, 5 wk | 34.4% [30.8%, 38.2%] | 0.7% | - |
+| volume_breakout | 20d | 420 | hint | 420 | -7.06% [-11.22%, -3.63%] n=420, 4 wk | 33.3% [29.0%, 38.0%] | 0.7% | - |
+| volume_spurt_notice | 1d | 113 | not in B0 | 0 | - | - | - | 2.2% |
+| volume_spurt_notice | 5d | 100 | not in B0 | 0 | - | - | - | 5.2% |
+| volume_spurt_notice | 20d | 68 | not in B0 | 0 | - | - | - | 15.8% |
 
 ## B0 by liquidity bucket (5d, NSE equities)
 
 | bucket | n | B0 net (95% week-block CI) |
 |---|---|---|
-| large | 209 | -4.39% [-7.39%, -0.28%] n=209, 5 wk |
-| mid | 620 | -2.14% [-5.03%, +0.44%] n=620, 5 wk |
-| small | 740 | -4.32% [-6.25%, -1.32%] n=740, 5 wk |
-| unknown | 43 | -0.35% [-12.26%, +5.44%] n=43, 3 wk |
+| large | 216 | -5.51% [-8.33%, -1.38%] n=216, 5 wk |
+| mid | 486 | -2.11% [-4.78%, +0.76%] n=486, 5 wk |
+| small | 739 | -4.56% [-6.60%, -1.50%] n=739, 5 wk |
+| unknown | 55 | -3.79% [-15.54%, +4.14%] n=55, 4 wk |
 
 ## Macro views (calibration only, never playbook evidence)
 
