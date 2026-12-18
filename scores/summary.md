@@ -1,6 +1,6 @@
 # Prediction agent scoreboard
 
-Generated 2026-12-17 19:17Z.
+Generated 2026-12-18 19:14Z.
 
 > **No verdict is valid before the T+90 checkpoint.** At n~60 a one-sided 5% test can only
 > detect roughly a 61%+ hit rate: a month can show a track is broken, never that it works.
